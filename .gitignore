@@ -1,0 +1,10 @@
+# ROS 2 build folders
+build/
+install/
+log/
+
+# Editor files
+.vscode/
+*.swp
+*.log
+*.bak
